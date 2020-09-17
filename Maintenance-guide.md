@@ -2,7 +2,7 @@
 
 ## Back-end: auto-generating the documentation from Rmd files
 
-The back end of the website relies on the [pkgdown](https://pkgdown.r-lib.org/).
+The back end of the website relies on the [pkgdown R package](https://pkgdown.r-lib.org/).
 pkgdown primary goal is to provide R package developers with a simple way to
 produce a good-looking and user-friendly documentation. As such, all content
 will be generated from items that already exist in packages. In particular:
