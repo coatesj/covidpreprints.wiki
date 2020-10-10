@@ -38,7 +38,7 @@ renamed our custom containers for the timeline to `container-tl`).
 The website is auto-deployed via GitHub Actions, and more precisely via the 
 action defined in [`pkgdown.yaml`](https://github.com/coatesj/covidpreprints/blob/master/.github/workflows/pkgdown.yaml).
 This action was modified from the default template provided by 
-`usethis::use_github_action("pkgdown")`.
+`usethis::use_github_action("pkgdown")`. If something breaks with the auto-deploy, it may be worth checking the changes in the [upstream file](https://raw.githubusercontent.com/r-lib/actions/master/examples/pkgdown.yaml) in case it is a general issue and they added a fix on their side
 
 This action runs (and auto-deploys the website) at two times:
 - [every time the code in the GitHub repository is updated](https://github.com/coatesj/covidpreprints/blob/1a41b7fa2931ffbab125b0a163eafdfd5f702338/.github/workflows/pkgdown.yaml#L2-L3)
